@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local build / run output
+output/
+/out/
+*.tmp
+
+# Editor / OS cruft (the kind a too-literal agent would also throw out)
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
